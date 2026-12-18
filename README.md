@@ -22,7 +22,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/originals/bd/4e/d3/bd4ed327189c2a56695beb91cd534570.gif" width="100%" alt="Coding GIF"/>
+      <img src="https://camo.githubusercontent.com/55baa35b146f3667153bcfe442cdbaec34a683c3c4ce4dd8e50cdb16d7bcc2be/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f62642f34652f64332f62643465643332373138396332613536363935626562393163643533343537302e676966" width="100%" alt="Coding GIF"/>
     </td>
   </tr>
 </table>
